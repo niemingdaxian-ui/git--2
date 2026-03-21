@@ -1,0 +1,9 @@
+{
+  "name": "doubao-xiaohongshu-rewriter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple web app that rewrites copy with Doubao-Seed-2.0-lite.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

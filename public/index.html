@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>小红书爆款改写器</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="eyebrow">Doubao Rewrite Studio</p>
+        <h1>把普通文字改成更像小红书爆款的文案</h1>
+        <p class="intro">
+          输入原始文字，点击按钮后会通过字节 API 调用
+          <strong>doubao-seed-2-0-lite-260215</strong> 进行改写，输出更有吸引力、带适量表情的版本。
+        </p>
+      </section>
+
+      <section class="panel">
+        <label class="label" for="sourceText">原始文字</label>
+        <textarea
+          id="sourceText"
+          class="textarea"
+          placeholder="例如：这款面膜补水效果不错，敷完之后皮肤会比较舒服。"
+        ></textarea>
+
+        <div class="actions">
+          <button id="rewriteButton" class="button" type="button">开始改写</button>
+          <button id="copyButton" class="button button-secondary" type="button" disabled>
+            复制结果
+          </button>
+          <span id="statusText" class="status">
+            <span id="statusDot" class="status-dot"></span>
+            <span id="statusLabel">等待输入</span>
+          </span>
+        </div>
+
+        <p class="shortcut-tip">快捷键：`Ctrl + Enter` 或 `Command + Enter` 可直接提交</p>
+
+        <label class="label" for="resultText">改写结果</label>
+        <div id="resultText" class="result empty">改写结果会显示在这里。</div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
